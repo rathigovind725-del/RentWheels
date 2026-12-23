@@ -1,4 +1,4 @@
-# 🚗 Rental Vehicle Management System
+# RentWheels: A Rental Vehicle Management System
 
 ## 1. Project Overview
 
